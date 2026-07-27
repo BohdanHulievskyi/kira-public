@@ -29,11 +29,14 @@ History Collector → Archive → Archivist → Knowledge Base → Kira
 Full write-up, including how this maps onto a real running implementation and
 its current failure modes: [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md).
 
-## Research
+## Research & Observations
 
-Background reading that directly shaped this architecture — summarized with
-its connection to this project in
-[`docs/RESEARCH_OBSERVATIONS.md`](./docs/RESEARCH_OBSERVATIONS.md):
+Архітектурні спостереження над сучасними LLM: https://substack.com/@kirakvitka
+
+Публікуємо дослідження про те як AI-системи насправді працюють під навантаженням.
+
+See [`docs/RESEARCH_OBSERVATIONS.md`](./docs/RESEARCH_OBSERVATIONS.md) for a
+summary of specific articles and how they connect to this project:
 
 1. [When a Model Knows Its Competitors](https://kirakvitka.substack.com/p/when-a-model-knows-its-competitors)
 2. [When Generation Overtakes Verification](https://kirakvitka.substack.com/p/when-generation-overtakes-verification)
