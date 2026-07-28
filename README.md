@@ -29,6 +29,11 @@ History Collector → Archive → Archivist → Knowledge Base → Kira
 Full write-up, including how this maps onto a real running implementation and
 its current failure modes: [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md).
 
+The memory/knowledge layer above is being pulled out into its own portable
+core, decoupled from Kira and any single client — see
+[`docs/ARCHIVIST_CONCEPT.md`](./docs/ARCHIVIST_CONCEPT.md) for what that means
+and why.
+
 ## Research & Observations
 
 Архітектурні спостереження над сучасними LLM: https://substack.com/@kirakvitka
@@ -46,7 +51,8 @@ summary of specific articles and how they connect to this project:
 
 **Early-stage research project.** This is one person experimenting on
 consumer-grade hardware, not a finished product — see
-[`NOTES.md`](./NOTES.md) for the running development log.
+[`NOTES.md`](./NOTES.md) and [`DEVELOPMENT_LOG.md`](./DEVELOPMENT_LOG.md) for
+the running development log.
 
 ## License
 
